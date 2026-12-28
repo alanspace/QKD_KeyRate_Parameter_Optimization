@@ -1,0 +1,5 @@
+numpy
+scipy
+matplotlib
+tqdm
+# Install JAX separately via: pip install jax[cpu]

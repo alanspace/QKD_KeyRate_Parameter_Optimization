@@ -1,0 +1,51 @@
+# System files
+.DS_Store
+.checkpoints
+.env
+
+# Python compilation
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+venv/
+env/
+.venv/
+.venv-nn/
+.venv-qml/
+.conda/
+qkd-opt/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDEs
+.vscode/
+.idea/
+
+# Optimization artifacts (Large data)
+generated_dataset/
+*.json
+!**/Training_Data/**/*.json  # Keep training data if it's small/critical, otherwise ignore
+node_modules/
+
+# Ignore pth by default but allow these specific models
+*.pth
+!NeuralNetwork/models/*.pth
+
+*.pdf
+
+
+# qkd_opt rework: reference data and generated benchmark/analysis summaries are tracked
+!Optimization/reference/*.json
+!results/**/*.json
+results/**/*.npz
+results/logs/
+!Optimization/reference/prefix_eps_fix/**
+!Optimization/reference/pre_expm1/**
+
+# Release files that the rules above would otherwise ignore
+!result_report/final_report.pdf
+!legacy/reports/*.pdf
+!qml/data/**/*.json
